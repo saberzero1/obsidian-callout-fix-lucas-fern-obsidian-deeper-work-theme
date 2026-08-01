@@ -558,7 +558,7 @@ pre.line-numbers>code {
 }
 
 :not(.is-collapsed)>.callout-title:not(:only-child) {
-  border-bottom: 2px solid rgba(var(--callout-color), 0.3) !important;
+  border-bottom: 2px solid color-mix(in srgb, var(--callout-color) 30%, transparent) !important;
   padding-bottom: 0.6rem;
   margin-bottom: 6px;
 }
